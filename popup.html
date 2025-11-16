@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Icon Collection</title>
+    <style>
+      * {
+        box-sizing: border-box;
+        scroll-behavior: smooth;
+        font-family: "InstrumentSans", sans-serif;
+        -ms-overflow-style: none; /* IE and Edge */
+        scrollbar-width: none; /* Firefox */
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+      }
+      body {
+        width: 350px;
+        margin: 0;
+        padding: 15px;
+      }
+
+      .mainArea {
+        display: flex;
+        flex-direction: column;
+      }
+      textarea {
+        width: 100%;
+        height: 100px;
+        padding: 8px;
+        border-radius: 8px;
+      }
+      button {
+        margin-top: 5px;
+        padding: 8px;
+        width: 100%;
+        border: none;
+        background: #5fbaff;
+        border-radius: 4px;
+        font-weight: 500;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(6, 1fr);
+        gap: 10px;
+      }
+      .icon-box {
+        border: 1px solid #ccc;
+        border-radius: 4px;
+        padding: 8px;
+        cursor: pointer;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+      .icon-box:hover {
+        background: #f0f0f0;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="mainArea">
+      <h3>Add SVG Icon</h3>
+      <textarea id="svgInput" placeholder="Paste SVG here"></textarea>
+      <button id="saveBtn">Save Icon</button>
+
+      <h3>Icons</h3>
+      <div class="grid" id="iconGrid"></div>
+    </div>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
